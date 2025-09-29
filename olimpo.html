@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Metadados básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Filho do Olimpo</title>
+    
+    <!-- Link para o arquivo CSS -->
+    <link rel="stylesheet" href="olimpo.css">
+    
+    <!-- Fonte temática (Cinzel) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Container principal -->
+    <div id="game-container" class="container">
+
+        <!-- Tela de boas-vindas -->
+        <div id="welcome-screen" class="screen">
+            <h1>Filho do Olimpo</h1>
+            <p>
+                Descubra qual deus grego você mais se parece!  
+                Responda às perguntas e veja se você tem a sabedoria de Atena, o poder de Zeus ou a astúcia de Hermes.
+            </p>
+            <!-- Botão para iniciar o quiz -->
+            <button id="start-btn" class="btn">Iniciar Jornada</button>
+        </div>
+
+        <!-- Tela do quiz -->
+        <div id="quiz-screen" class="screen hidden">
+            <!-- Barra de progresso -->
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            
+            <!-- Texto da pergunta -->
+            <h2 id="question-text"></h2>
+            
+            <!-- Container onde as opções de resposta serão inseridas dinamicamente -->
+            <div id="options-container" class="options-container"></div>
+            
+            <!-- Botão para ir para a próxima pergunta -->
+            <button id="next-btn" class="btn hidden">Próxima Pergunta</button>
+        </div>
+
+        <!-- Tela de resultado final -->
+        <div id="result-screen" class="screen hidden">
+            <h2 id="result-title"></h2>
+            
+            <div class="result-content">
+                <!-- Imagem do deus vencedor -->
+                <img id="character-image" src="" alt="Deus Grego" class="character-image">
+                
+                <!-- Detalhes do deus vencedor -->
+                <div class="character-details">
+                    <h3 id="character-name"></h3>
+                    <p id="character-description"></p>
+                    <p id="character-score"></p>
+                </div>
+            </div>
+            
+            <!-- Botão para reiniciar o quiz -->
+            <button id="restart-btn" class="btn">Recomeçar</button>
+        </div>
+    </div>
+
+    <!-- Link para o arquivo JavaScript -->
+    <script src="olimpo.js"></script>
+</body>
+</html>
