@@ -1,18 +1,16 @@
-/* ===== Estilo geral da página ===== */
 body {
-    font-family: 'Cinzel', serif; /* Fonte temática */
+    font-family: 'Cinzel', serif;
     background: url("https://aventurasnahistoria.com.br/wp-content/uploads/deuses_gregos.jpg") no-repeat center center fixed;
-    background-size: cover; /* Ajusta a imagem para cobrir toda a tela */
+    background-size: cover;
     color: #fff;
     min-height: 100vh;
     display: flex;
-    align-items: center; /* Centraliza verticalmente */
-    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;
+    justify-content: center;
     padding: 24px;
     position: relative;
 }
 
-/* Camada escura por cima do background para melhorar contraste do texto */
 body::before {
     content: "";
     position: absolute;
@@ -21,11 +19,10 @@ body::before {
     z-index: 0;
 }
 
-/* Container principal do quiz */
 .container {
     position: relative;
-    z-index: 1; /* Garante que fique acima da camada escura */
-    background: rgba(20, 20, 30, 0.85); /* Fundo semi-transparente */
+    z-index: 1;
+    background: rgba(20, 20, 30, 0.85);
     padding: 32px;
     border-radius: 16px;
     box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
@@ -34,22 +31,19 @@ body::before {
     text-align: center;
 }
 
-/* Cada tela (welcome, quiz, resultado) */
 .screen {
-    display: none; /* Esconde por padrão */
+    display: none;
 }
 .screen.active,
 .screen:not(.hidden) {
-    display: block; /* Exibe tela ativa */
+    display: block;
 }
 
-/* Títulos */
 h1, h2, h3 {
     font-family: 'Cinzel', serif;
     margin-bottom: 16px;
 }
 
-/* Botões */
 .btn {
     background: goldenrod;
     color: #000;
@@ -66,7 +60,6 @@ h1, h2, h3 {
     background: gold;
 }
 
-/* Container das opções */
 .options-container {
     display: flex;
     flex-direction: column;
@@ -74,7 +67,6 @@ h1, h2, h3 {
     margin-top: 20px;
 }
 
-/* Cada opção */
 .option {
     padding: 12px;
     border: 2px solid #fff;
@@ -91,7 +83,6 @@ h1, h2, h3 {
     border-color: gold;
 }
 
-/* Barra de progresso */
 .progress-bar {
     height: 12px;
     background: rgba(255, 255, 255, 0.2);
@@ -101,12 +92,11 @@ h1, h2, h3 {
 }
 .progress-fill {
     height: 100%;
-    width: 0%; /* Será atualizado dinamicamente pelo JS */
+    width: 0%;
     background: goldenrod;
     transition: width 0.3s ease-in-out;
 }
 
-/* Tela de resultado */
 .result-content {
     display: flex;
     align-items: center;
@@ -115,7 +105,6 @@ h1, h2, h3 {
     flex-wrap: wrap;
 }
 
-/* Imagem do deus vencedor */
 .character-image {
     width: 150px;
     border-radius: 12px;
